@@ -17,7 +17,7 @@ Mon approche consiste à comprendre les besoins, concevoir des solutions adapté
 - Automatisation des processus et tâches répétitives.
 - Intégration de fonctionnalités d'intelligence artificielle.
 
-## 🛠️ Technologies et outils
+## Technologies et outils
 
 **Langages :** Python, JavaScript, TypeScript, HTML, CSS.
 
