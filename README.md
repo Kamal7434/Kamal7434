@@ -1,6 +1,6 @@
 # Bonjour, je suis DJIBRILLA ABOUBAKAR 👋
 
-### Développeur Full Stack | Concepteur de solutions numériques
+### Concepteur de solutions numériques | Développeur Full Stack Web & Mobile | Automatisation & Intelligence Artificielle
 
 Diplômé en Génie Logiciel, je conçois et développe des solutions numériques adaptées aux besoins concrets des entreprises, des professionnels et des particuliers.
 
