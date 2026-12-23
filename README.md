@@ -1,16 +1,51 @@
-## Hi there 👋
+# Bonjour, je suis DJIBRILLA ABOUBAKAR 👋
 
-<!--
-**Kamal7434/Kamal7434** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Développeur Full Stack | Concepteur de solutions numériques
 
-Here are some ideas to get you started:
+Diplômé en Génie Logiciel, je conçois et développe des solutions numériques adaptées aux besoins concrets des entreprises, des professionnels et des particuliers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je m'intéresse particulièrement au développement web et mobile, à l'automatisation des processus et à l'intégration de fonctionnalités basées sur l'intelligence artificielle.
+
+Mon approche consiste à comprendre les besoins, concevoir des solutions adaptées et les transformer en applications utiles, fiables et évolutives.
+
+---
+
+## 💻 Domaines d'intervention
+
+- Développement de sites web et d'applications web.
+- Développement d'applications mobiles.
+- Automatisation des processus et tâches répétitives.
+- Intégration de fonctionnalités d'intelligence artificielle.
+
+## 🛠️ Technologies et outils
+
+**Langages :** Python, JavaScript, TypeScript, HTML, CSS.
+
+**Frontend :** React.js, Next.js.
+
+**Mobile :** React Native, Expo.
+
+**Backend :** FastAPI, Django.
+
+**Bases de données :** PostgreSQL, SQL.
+
+**Outils :** Git, GitHub, Docker.
+
+## 🚀 Quelques projets
+
+### Kavira
+Solution numérique dédiée à la gestion des activités des propriétaires de motos et de taxis : véhicules, conducteurs, contrats, versements et suivi des incidents.
+
+### Couturah
+Plateforme numérique facilitant la mise en relation entre clients et ateliers de couture, ainsi que la gestion et le suivi des commandes.
+
+## 📈 Activité et contributions
+
+Je continue à développer mes compétences à travers la réalisation de projets concrets, l'exploration de nouvelles technologies et l'amélioration continue de mes solutions.
+
+## 🤝 Collaborations
+
+Je suis ouvert aux collaborations, aux opportunités professionnelles et aux projets qui contribuent à résoudre des problèmes concrets grâce à la technologie.
+
+📩 **Contact :** kamaldjibrilla09@gmail.com
+
