@@ -1,4 +1,4 @@
-# Bonjour, je suis DJIBRILLA ABOUBAKAR 👋
+# Bonjour, je suis DJIBRILLA ABOUBAKAR
 
 ### Concepteur de solutions numériques | Développeur Full Stack Web & Mobile | Automatisation & Intelligence Artificielle
 
@@ -10,7 +10,7 @@ Mon approche consiste à comprendre les besoins, concevoir des solutions adapté
 
 ---
 
-## 💻 Domaines d'intervention
+## Domaines d'intervention
 
 - Développement de sites web et d'applications web.
 - Développement d'applications mobiles.
@@ -31,21 +31,41 @@ Mon approche consiste à comprendre les besoins, concevoir des solutions adapté
 
 **Outils :** Git, GitHub, Docker.
 
-## 🚀 Quelques projets
+## Quelques projets
 
 ### Kavira
-Solution numérique dédiée à la gestion des activités des propriétaires de motos et de taxis : véhicules, conducteurs, contrats, versements et suivi des incidents.
+
+Solution numérique dédiée à la gestion des activités des propriétaires de motos et de taxis.
+
+Gestion des véhicules et des conducteurs.
+
+Suivi des contrats et des versements.
+
+Gestion des incidents et suivi des activités.
+
+Espaces dédiés aux propriétaires et aux conducteurs.
+
+Technologies : React Native, Expo, TypeScript, Next.js, FastAPI, PostgreSQL.
 
 ### Couturah
+
 Plateforme numérique facilitant la mise en relation entre clients et ateliers de couture, ainsi que la gestion et le suivi des commandes.
 
-## 📈 Activité et contributions
+Découverte des ateliers de couture.
+
+Gestion et suivi des commandes.
+
+Notifications et suivi de l'expérience client.
+
+Technologies : React Native, Expo, TypeScript, Next.js, FastAPI et PostgreSQL.
+
+## Activité et contributions
 
 Je continue à développer mes compétences à travers la réalisation de projets concrets, l'exploration de nouvelles technologies et l'amélioration continue de mes solutions.
 
-## 🤝 Collaborations
+## Collaborations
 
 Je suis ouvert aux collaborations, aux opportunités professionnelles et aux projets qui contribuent à résoudre des problèmes concrets grâce à la technologie.
 
-📩 **Contact :** kamaldjibrilla09@gmail.com
+**Contact :** kamaldjibrilla09@gmail.com
 
